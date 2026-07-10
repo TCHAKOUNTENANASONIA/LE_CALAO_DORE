@@ -1,0 +1,86 @@
+.horaires-section {
+  background-color: var(--vert-foret);
+  padding: 60px 0;
+}
+
+.horaires-section h2 {
+  font-size: 2rem;
+  color: var(--or);
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.horaires-section h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--or);
+  margin: 12px auto 0;
+  border-radius: 2px;
+  opacity: 0.5;
+}
+
+/* ---- Liste des jours ---- */
+.list-group {
+  max-width: 560px;
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.list-group-item {
+  background-color: rgba(255, 255, 255, 0.06);
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--creme);
+  padding: 14px 20px;
+  font-size: 0.97rem;
+  transition: background 0.15s;
+}
+
+.list-group-item:last-child {
+  border-bottom: none;
+}
+
+.list-group-item:hover {
+  background-color: rgba(255, 255, 255, 0.10);
+}
+
+/* Jour actuel mis en évidence */
+.list-group-item.current-day {
+  background-color: rgba(233, 184, 36, 0.18);
+  border-left: 3px solid var(--or);
+}
+
+.list-group-item.current-day span.fw-bold {
+  color: var(--or);
+}
+
+/* ---- Badges OUVERT / FERMÉ ---- */
+.badge.bg-success {
+  background-color: #1a7a4a !important;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 50px;
+}
+
+.badge.bg-danger {
+  background-color: var(--terracotta) !important;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 50px;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 600px) {
+  .list-group-item {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 6px;
+  }
+}

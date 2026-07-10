@@ -1,0 +1,119 @@
+section#menu {
+  background-color: #fff;
+  padding: 60px 16px;
+}
+
+section#menu h2 {
+  font-size: 2rem;
+  color: #2D4A3E;
+  text-align: center;
+  margin-bottom: 1.2rem;
+  font-family: 'Playfair Display', serif;
+  
+}
+
+section#menu h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #E9B824;
+  margin: 12px auto 2.5rem;
+  border-radius: 2px;
+  
+}
+
+/* ---- Grille : forcer 3 colonnes sur desktop ---- */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* ---- Card avec cadre visible ---- */
+.card {
+  border: 2px solid #E9B824 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.10);
+  transition: transform 0.2s, box-shadow 0.2s;
+  background-color: #FAF3E0 !important;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 28px rgba(200, 75, 49, 0.18);
+  border-color: #C84B31 !important;
+}
+
+.card-body {
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ---- Badge catégorie ---- */
+.badge {
+  font-size: 0.75rem;
+  padding: 5px 12px;
+  border-radius: 50px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  width: fit-content;
+}
+
+.bg-success {
+  background-color: #2D4A3E !important;
+  color: #FAF3E0 !important;
+}
+
+.bg-danger {
+  background-color: #C84B31 !important;
+  color: #fff !important;
+}
+
+.bg-warning {
+  background-color: #E9B824 !important;
+  color: #2D4A3E !important;
+}
+
+/* ---- Titre du plat ---- */
+.card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  color: #2D4A3E;
+  margin: 4px 0;
+  font-weight: 700;
+}
+
+/* ---- Description ---- */
+.card-text {
+  font-size: 0.88rem;
+  color: #666;
+  flex: 1;
+  margin-bottom: 8px;
+}
+
+/* ---- Prix ---- */
+.price {
+  font-size: 1.05rem;
+  color: #C84B31;
+  font-weight: 700;
+  margin: 0;
+  padding-top: 8px;
+  border-top: 1px dashed #E9B824;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+/* Tablette : 2 colonnes — géré par col-md-6 Bootstrap */
+/* Mobile : 1 colonne — géré par col-12 Bootstrap */
+
+@media (max-width: 600px) {
+  .card {
+    margin-bottom: 4px;
+  }
+}

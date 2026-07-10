@@ -1,0 +1,21 @@
+<header>
+    <div class="logo">Le Calao Doré</div>
+    <button class="menu-toggle" (click)="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <!-- Navbar : visible par défaut sur desktop, conditionnelle sur mobile -->
+    @if (isMenuOpen || !isMobile) {
+        <nav>
+            @for (link of links; track link) {
+                <a [class.active]="activeLink === link"
+                    (click)="setActive(link)">
+                    {{ link }}
+                </a>
+            }
+        </nav>
+    }
+</header>
+

@@ -1,0 +1,115 @@
+header {
+  background-color: #2D4A3E;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* ---- Logo ---- */
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--or);
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  color: violet;
+}
+
+/* ---- Navbar desktop ---- */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+}
+
+nav a {
+  color: var(--creme);
+  font-size: 0.95rem;
+  font-weight: 400;
+  padding: 6px 14px;
+  border-radius: 4px;
+ 
+  transition: background 0.2s, color 0.2s;
+  cursor: pointer;
+}
+
+nav a:hover {
+  background-color: rgba(233, 184, 36, 0.15);
+  color: var(--or);
+}
+
+nav a.active {
+  background-color: var(--or);
+  color: var(--vert-foret);
+  font-weight: 700;
+}
+
+/* ---- Burger (mobile only) ---- */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 4px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: #fff;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+/* ---- Tablette (600–900px) ---- */
+@media (max-width: 900px) {
+  nav a {
+    padding: 6px 10px;
+    font-size: 0.88rem;
+  }
+}
+
+/* ---- Mobile (< 600px) ---- */
+@media (max-width: 600px) {
+  header {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 12px 16px;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  nav {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 8px 0 12px;
+    gap: 4px;
+    border-top: 1px solid rgba(233, 184, 36, 0.2);
+    margin-top: 8px;
+  }
+
+  nav a {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 1rem;
+    border-radius: 6px;
+  }
+}

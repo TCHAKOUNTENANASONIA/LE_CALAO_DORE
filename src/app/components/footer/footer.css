@@ -1,0 +1,159 @@
+.footer {
+  background: linear-gradient(135deg, #1a2e26 0%, #2D4A3E 100%);
+  color: #FAF3E0;
+  padding: 56px 0 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Décoration top du footer */
+.footer::before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(to right, #C84B31, #E9B824, #C84B31);
+}
+
+/* ---- Titres colonnes ---- */
+.footer h5 {
+  font-family: 'Playfair Display', serif;
+  color: #E9B824;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(233, 184, 36, 0.25);
+}
+
+/* ---- Texte courant ---- */
+.footer p {
+  font-size: 0.9rem;
+  color: rgba(250, 243, 224, 0.75);
+  line-height: 2;
+  margin-bottom: 4px;
+}
+
+/* ---- Réseaux sociaux ---- */
+.socials {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: rgba(250, 243, 224, 0.75);
+  transition: color 0.2s, gap 0.2s;
+  text-decoration: none;
+}
+
+.socials a span.icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(233, 184, 36, 0.15);
+  border: 1px solid rgba(233, 184, 36, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.socials a:hover {
+  color: #E9B824;
+}
+
+.socials a:hover span.icon {
+  background: rgba(233, 184, 36, 0.3);
+  border-color: #E9B824;
+}
+
+/* ---- Liens rapides ---- */
+.list-unstyled {
+  margin: 0;
+  padding: 0;
+}
+
+.list-unstyled li {
+  margin-bottom: 10px;
+}
+
+.list-unstyled a {
+  font-size: 0.9rem;
+  color: rgba(250, 243, 224, 0.75);
+  transition: color 0.2s, padding-left 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.list-unstyled a::before {
+  content: '›';
+  color: #E9B824;
+  font-size: 1.1rem;
+  font-weight: 700;
+  transition: transform 0.2s;
+}
+
+.list-unstyled a:hover {
+  color: #E9B824;
+  padding-left: 4px;
+}
+
+/* ---- Séparateur ---- */
+.footer hr {
+  border: none;
+  border-top: 1px solid rgba(233, 184, 36, 0.2);
+  margin: 40px 0 0;
+}
+
+/* ---- Barre copyright ---- */
+.footer .copyright-bar {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 16px 0;
+  margin-top: 0;
+}
+
+.footer .copyright-bar p {
+  font-size: 0.82rem;
+  color: rgba(250, 243, 224, 0.45);
+  text-align: center;
+  margin: 0;
+}
+
+.footer .copyright-bar span {
+  color: #E9B824;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 900px) {
+  .footer .col-md-4 {
+    margin-bottom: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 44px 0 0;
+  }
+
+  .footer .col-12 {
+    margin-bottom: 28px;
+  }
+
+  .footer .col-12:last-of-type {
+    margin-bottom: 0;
+  }
+}

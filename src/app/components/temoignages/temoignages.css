@@ -1,0 +1,136 @@
+.testimonials-section {
+  background-color: #FAF3E0;
+  padding: 60px 0;
+}
+
+/* ---- Titre centré ---- */
+.testimonials-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: #2D4A3E;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.testimonials-section h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #E9B824;
+  margin: 12px auto 2.5rem;
+  border-radius: 2px;
+}
+
+/* ---- Ligne de 3 cards centrée ---- */
+.testimonials-section .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+}
+
+.testimonials-section .col-12 {
+  display: flex;
+  justify-content: center;
+}
+
+/* ---- Card témoignage ---- */
+.testimonial-card {
+  border-radius: 16px;
+  width: 100%;
+  max-width: 320px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  padding: 32px 24px !important;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+}
+
+/* Guillemet décoratif */
+.testimonial-card::before {
+  content: '"';
+  font-family: 'Playfair Display', serif;
+  font-size: 7rem;
+  position: absolute;
+  top: -20px;
+  left: 16px;
+  opacity: 0.12;
+  line-height: 1;
+  color: #fff;
+}
+
+/* ---- Couleurs selon la note ---- */
+.testimonial-card.bg-success {
+  background-color: #2D4A3E !important;
+  color: #FAF3E0 !important;
+}
+
+.testimonial-card.bg-warning {
+  background-color: #E9B824 !important;
+  color: #2D4A3E !important;
+}
+
+.testimonial-card.bg-danger {
+  background-color: #C84B31 !important;
+  color: #fff !important;
+}
+
+/* ---- Étoiles ---- */
+.stars {
+  font-size: 1.3rem;
+  letter-spacing: 3px;
+  text-align: center;
+  margin-bottom: 16px !important;
+}
+
+/* ---- Texte du témoignage ---- */
+.testimonial-text {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  font-style: italic;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ---- Nom du client ---- */
+.testimonial-author {
+  font-size: 0.9rem;
+  font-weight: 700 !important;
+  margin-bottom: 0;
+  opacity: 0.85;
+  position: relative;
+  z-index: 1;
+}
+
+/* 
+   RESPONSIVE
+   */
+
+/* Tablette : 3 cards restent sur une ligne mais plus compactes */
+@media (max-width: 900px) {
+  .testimonial-card {
+    max-width: 280px;
+  }
+}
+
+/* Mobile : cards empilées verticalement */
+@media (max-width: 600px) {
+  .testimonials-section .row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .testimonial-card {
+    max-width: 100%;
+    width: 100%;
+  }
+}

@@ -1,0 +1,102 @@
+.hero {
+  min-height: 90vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-image: '/assets/images/hero-restaurant.jpg';
+}
+
+/* Overlay sombre pour lisibilité du texte */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.45) 0%,
+    rgba(45, 74, 62, 0.70) 100%
+  );
+}
+
+
+/* Contenu centré au-dessus de l'overlay */
+.content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 0 24px;
+  max-width: 700px;
+}
+
+.content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  color: #ffffff;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0);
+}
+
+.content p {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  color: white;
+  margin-bottom: 32px;
+  opacity: 0.92;
+}
+
+/* Bouton CTA */
+.btn-cta {
+  display: inline-block;
+  background-color: var(--terracotta);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 14px 36px;
+  border-radius: 50px;
+  border: 2px solid transparent;
+  transition: background 0.2s, border-color 0.2s, transform 0.15s;
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.btn-cta:hover {
+  background-color: transparent;
+  border-color: var(--or);
+  color: var(--or);
+  transform: translateY(-2px);
+}
+
+.btn-hero{
+    display: inline-block;
+    position: relative;
+    text-decoration: none;
+    padding: 20px 40px;
+    color: #000 !important;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.2s;
+    font-size: 18px;
+    background-color: #ffb03b;
+}
+
+.btn-hero:hover{
+    background-color: #e69922;
+    transform: scale(1.03);
+}
+
+
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 80vh;
+  }
+
+  .btn-cta {
+    width: 100%;
+    text-align: center;
+    padding: 16px;
+  }
+}
