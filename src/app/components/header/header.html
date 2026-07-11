@@ -4,18 +4,18 @@
         <span></span>
         <span></span>
         <span></span>
-        <span></span>
     </button>
-    <!-- Navbar : visible par défaut sur desktop, conditionnelle sur mobile -->
-    @if (isMenuOpen || !isMobile) {
-        <nav>
-            @for (link of links; track link) {
-                <a [class.active]="activeLink === link"
-                    (click)="setActive(link)">
-                    {{ link }}
-                </a>
-            }
-        </nav>
-    }
+
+
+    <nav class="menu" [class.open]="menuOpen">
+        <ul>
+            <li><a href="#"><strong>ACCEUIL</strong></a></li>
+            <li><a href="#"><strong>MENU</strong></a></li>
+            <li><a href="#"><strong>TEMOIGNAGES</strong></a></li>
+            <li><a href="#"><strong>HORAIRES</strong></a></li>
+            <li><a href="#"><strong>CONTACT</strong></a></li>
+        </ul>
+    </nav>
+
 </header>
 

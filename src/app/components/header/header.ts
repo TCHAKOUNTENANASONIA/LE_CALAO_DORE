@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, HostListener } from '@angular/core';
 
 @Component({
   selector: 'app-header',
@@ -8,14 +8,16 @@ import { Component } from '@angular/core';
 })
 export class Header {
   isMenuOpen = false;
-  isMobile: boolean=false;
+  isMobile: boolean = false;
   activeLink = 'Accueil';
   links = ['Accueil', 'Menu', 'Témoignages', 'Horaires', 'Contact'];
-  toggleMenu() {
-    this.isMenuOpen = !this.isMenuOpen;
+
+ menuOpen = false;
+
+
+  toggleMenu(){
+    this.menuOpen = !this.menuOpen;
+    
   }
-  setActive(link: string) {
-    this.activeLink = link;
-    this.isMenuOpen = false; // ferme le menu mobile après clic
-  }
+
 }
